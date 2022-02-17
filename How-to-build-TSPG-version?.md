@@ -7,7 +7,7 @@
 * `mkdir ./buildserver && cd ./buildserver`
 
 ## Building Up
-When it Comes to building there's a addiction to the cmake called `TSPG_BLACKLIST` it prevents you from cheats and resources waste.
+When it Comes to building there's a addiction to the cmake called `TSPG_BLACKLIST` this prevents anyone in servers and clients from putting unsafe rcon and servers commands into their servers.
 * `cmake .. -DCMAKE_BUILD_TYPE=Release -DSERVERONLY=ON -DRELEASE_WITH_DEBUG_FILE=ON -DTSPG_BLACKLIST=1 && make -j4` 
 
 A/N: if you have more than 4 core it will go really fast to compile depending on your computer.
